@@ -82,3 +82,5 @@ django-docs-6.0-en/
 priv-django-gradient-able-pro-main/
 **/upgrade-backup-*/
 **/skills-lock.json
+# Standalone repositories
+frontend/
