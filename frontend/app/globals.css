@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 98%;
+    --foreground: 222 47% 11%;
+    --muted: 210 24% 96%;
+    --muted-foreground: 215 16% 40%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --border: 214 27% 89%;
+    --input: 214 27% 89%;
+    --primary: 184 72% 34%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 22% 94%;
+    --secondary-foreground: 222 47% 11%;
+    --accent: 44 90% 93%;
+    --accent-foreground: 28 72% 28%;
+    --destructive: 0 78% 58%;
+    --destructive-foreground: 210 40% 98%;
+    --ring: 184 72% 34%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 40% 96%;
+    --muted: 222 26% 15%;
+    --muted-foreground: 214 20% 72%;
+    --popover: 222 40% 11%;
+    --popover-foreground: 210 40% 96%;
+    --card: 222 40% 11%;
+    --card-foreground: 210 40% 96%;
+    --border: 217 25% 21%;
+    --input: 217 25% 21%;
+    --primary: 184 62% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 27% 16%;
+    --secondary-foreground: 210 40% 96%;
+    --accent: 38 92% 24%;
+    --accent-foreground: 48 96% 89%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 184 62% 42%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .surface-panel {
+    @apply rounded-[1.75rem] border border-border/70 bg-card/85 shadow-[0_24px_80px_-36px_rgba(15,23,42,0.45)] backdrop-blur-xl;
+  }
+
+  .dashboard-grid {
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
